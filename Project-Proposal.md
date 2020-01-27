@@ -31,7 +31,7 @@ In this version of Tetris, users will be able to:
 ## Wireframes
 
 This app will consist of a single screen with the game grid, controls, and links to the Github, my LinkedIn, and the About modal. Game controls will include Start, Pause, and Music on/off buttons. The user will be able to toggle Pause either by clicking on the button or using the “p” button on their keyboard. To one side of the game grid, there will be a small panel showing the shapes of the next three pieces. Below it there will be two icons showing the level at which the user is currently playing, and the number of points they have accumulated.
- 
+
  
 ## Architecture and Technologies
 
