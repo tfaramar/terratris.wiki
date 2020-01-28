@@ -59,7 +59,7 @@ This project will be implemented with the following technologies:
 
 **Day 3**: Create the tetris gameplay logic. Goals for the day:
 * Finish writing Tetris game logic:
-  - Implement points with original Nintendo [scoring system]`https://tetris.wiki/Scoring`
+  - Implement points with original Nintendo [scoring system](https://tetris.wiki/Scoring)
   - Implement level up breakpoints, and level-by-level speed increment
   - Implement knowledge of player loss, and give signal upon player losing game
 * Render level, points, and upcoming pieces in panels to the right of the grid
