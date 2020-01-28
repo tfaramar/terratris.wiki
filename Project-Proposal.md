@@ -30,7 +30,7 @@ In this version of Tetris, users will be able to:
 
 ## Wireframes
 
-This app will consist of a single screen with the game grid, controls, and links to the Github, my LinkedIn, and the About modal. Game controls will include Start, Pause, and Music on/off buttons. The user will be able to toggle Pause either by clicking on the button or using the “p” button on their keyboard. To one side of the game grid, there will be a small panel showing the shapes of the next three pieces. Below it there will be two icons showing the level at which the user is currently playing, and the number of points they have accumulated.
+This app will consist of a single screen with the game grid, controls, and links to the Github, my LinkedIn, and the About modal. Game controls will include Start, Pause, and Music on/off buttons. The user will be able to toggle Pause either by clicking on the button or using the “p” button on their keyboard. To one side of the game grid, there will be a small panel showing the shapes of the next three pieces. Below it there will be two icons showing the level at which the user is currently playing, and the number of points they have accumulated. A rough mockup can be found [here](https://www.figma.com/file/xLX7eSza7RVbAdI5gbUiRo/Untitled?node-id=0%3A1)
 
 ## Architecture and Technologies
 
@@ -44,32 +44,32 @@ This project will be implemented with the following technologies:
 ## Implementation Timeline
 
 **Day 1**: Setup all necessary libraries, including getting webpack up and running and Anime.js installed. Write a basic entry file and start outlining the scripts. Complete wireframe with desired theme. Goals for the day:
-* Successfully bundle entry file
-* Setup canvas with game grid
-* Start building the seven tetrominoes, with four rotation patterns for each piece
+- [ ] Successfully bundle entry file
+- [ ] Setup canvas with game grid
+- [ ] Start building the seven tetrominoes, with four rotation patterns for each piece
 
 
 **Day 2**: Connect tetrominoes to grid. Build in the ability to rotate each piece. Goals for the day:
-* Complete the tetromino modules (constructor, update functions)
-* Implement sequential descent of pieces from top to bottom of grid
-* Implement keyboard controls to move pieces laterally and rotate pieces
-* Implement function to handle collision with bottom of board, sides of board, and other set pieces
-* Implement function to handle hard drop on spacebar
-* Design file system to hold different parts of game and separate code accordingly
+- [ ] Complete the tetromino modules (constructor, update functions)
+- [ ] Implement sequential descent of pieces from top to bottom of grid
+- [ ] Implement keyboard controls to move pieces laterally and rotate pieces
+- [ ] Implement function to handle collision with bottom of board, sides of board, and other set pieces
+- [ ] Implement function to handle hard drop on spacebar
+- [ ] Design file system to hold different parts of game and separate code accordingly
 
 **Day 3**: Create the tetris gameplay logic. Goals for the day:
-* Finish writing Tetris game logic:
-  - Implement points with original Nintendo [scoring system](https://tetris.wiki/Scoring)
-  - Implement level up breakpoints, and level-by-level speed increment
-  - Implement knowledge of player loss, and give signal upon player losing game
-* Render level, points, and upcoming pieces in panels to the right of the grid
+- [ ] Finish writing Tetris game logic:
+  - [ ] Implement points with original Nintendo [scoring system](https://tetris.wiki/Scoring)
+  - [ ] Implement level up breakpoints, and level-by-level speed increment
+  - [ ] Implement knowledge of player loss, and give signal upon player losing game
+- [ ] Render level, points, and upcoming pieces in panels to the right of the grid
 
 **Day 4**: Install the controls for the user to interact with the game. Style the frontend, making it polished and professional. Goals for the day:
-* Import music from MP3 file
-* Create controls for pause, start, toggle music
-* Finish styles
-* Build about modal
-* Add personal links to page
+- [ ] Import music from MP3 file
+- [ ] Create controls for pause, start, toggle music
+- [ ] Finish styles
+- [ ] Build about modal
+- [ ] Add personal links to page
 
 ## Bonus features
 
