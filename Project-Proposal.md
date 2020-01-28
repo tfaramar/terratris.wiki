@@ -67,7 +67,9 @@ This project will be implemented with the following technologies:
 **Day 4**: Install the controls for the user to interact with the game. Style the frontend, making it polished and professional. Goals for the day:
 - [ ] Import music from MP3 file
 - [ ] Create controls for pause, start, toggle music
+- [ ] Build CSS Totoro and block components (style for value of 1, per piece)
 - [ ] Finish styles
+ - [ ] Add animations
 - [ ] Build about modal
 - [ ] Add personal links to page
 
