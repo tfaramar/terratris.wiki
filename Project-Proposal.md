@@ -53,14 +53,19 @@ This project will be implemented with the following technologies:
 * Complete the tetromino modules (constructor, update functions)
 * Implement sequential descent of pieces from top to bottom of grid
 * Implement keyboard controls to move pieces laterally and rotate pieces
+* Implement function to handle collision with bottom of board, sides of board, and other set pieces
+* Implement function to handle hard drop on spacebar
+* Design file system to hold different parts of game and separate code accordingly
 
-**Day 3**: Create the tetris logic. Goals for the day:
+**Day 3**: Create the tetris gameplay logic. Goals for the day:
 * Finish writing Tetris game logic:
   - Implement points
   - Implement level up breakpoints, and level-by-level speed increment
+  - Implement knowledge of player loss, and give signal upon player losing game
 * Render level, points, and upcoming pieces in panels to the right of the grid
 
 **Day 4**: Install the controls for the user to interact with the game. Style the frontend, making it polished and professional. Goals for the day:
+* Import music from MP3 file
 * Create controls for pause, start, toggle music
 * Finish styles
 * Build about modal
