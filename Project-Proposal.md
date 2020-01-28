@@ -44,16 +44,16 @@ This project will be implemented with the following technologies:
 ## Implementation Timeline
 
 **Day 1**: Setup all necessary libraries, including getting webpack up and running and Anime.js installed. Write a basic entry file and start outlining the scripts. Complete wireframe with desired theme. Goals for the day:
-- [ ] Successfully bundle entry file
-- [ ] Setup canvas with game grid
-- [ ] Start building the seven tetrominoes, with four rotation patterns for each piece
+- [x] Successfully bundle entry file
+- [x] Setup canvas with game grid
+- [x] Start building the seven tetrominoes, with four rotation patterns for each piece
 
 
 **Day 2**: Connect tetrominoes to grid. Build in the ability to rotate each piece. Goals for the day:
 - [ ] Complete the tetromino modules (constructor, update functions)
-- [ ] Implement sequential descent of pieces from top to bottom of grid
-- [ ] Implement keyboard controls to move pieces laterally and rotate pieces
-- [ ] Implement function to handle collision with bottom of board, sides of board, and other set pieces
+- [x] Implement sequential descent of pieces from top to bottom of grid
+- [x] Implement keyboard controls to move pieces laterally and rotate pieces
+- [x] Implement function to handle collision with bottom of board, sides of board, and other set pieces
 - [ ] Implement function to handle hard drop on spacebar
 - [ ] Design file system to hold different parts of game and separate code accordingly
 
