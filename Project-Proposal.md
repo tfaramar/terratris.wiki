@@ -79,3 +79,4 @@ My primary goal is to create a clean, well-functioning game of Tetris. However, 
 
 * Implement the awarding of bombs, in singles or pairs, based on the user’s point increases. The bombs can also be moved laterally by the user, and will destroy the first block that they make direct contact with.
 * Implement a cooperative two-player option, in which two blocks will fall at a time, and users can use different parts of the keyboard to control each piece.
+* Add another sound option as an alternative to music: [rainforest sounds](http://soundbible.com/1818-Rainforest-Ambience.html)
